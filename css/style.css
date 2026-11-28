@@ -189,7 +189,6 @@ figcaption {
   display: flex;
   justify-content: center;
   align-items: center;
-  font-weight: 200;
 }
 
 /* HEADING */
@@ -253,9 +252,8 @@ section {
   margin-bottom: var(--avstand-xs);
 }
 .bild-box figcaption {
-  font-weight: 600;
   margin-top: 0.5rem;
-  font-size: var(--h5-clamp);
+  font-size: var(--h6-clamp);
 }
 
 /* STUDERA SEKTION */
