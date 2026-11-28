@@ -185,10 +185,12 @@ picture {
 }
 
 figcaption {
-  /* width: 100%; */
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
+  padding-inline: var(--avstand-sm);
+  padding-top: var(--avstand-xs);
 }
 
 /* HEADING */
@@ -203,7 +205,7 @@ h2 {
   width: 100%;
   display: flex;
   justify-content: center;
-  margin-block: var(--avstand-md);
+  margin-block: var(--avstand-md) var(--avstand-sm);
   color: var(--accent-farg);
   text-align: center;
 }
@@ -220,7 +222,7 @@ h2 {
 }
 /* article, */
 section {
-  margin-block: var(--avstand-xl);
+  margin-block: var(--avstand-sm);
   padding-inline: var(--avstand-sm);
   box-shadow: var(--box-shadow);
   border: 1px solid var(--border-farg);
