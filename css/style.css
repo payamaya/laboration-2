@@ -178,7 +178,7 @@ blockquote {
   background-color: var(--sekundar-farg);
   color: var(--vit-farg);
   padding: var(--avstand-xs);
-  margin: var(--avstand-l) 0;
+  margin-block: var(--avstand-md) var(--avstand-md);
   font-style: italic;
 }
 
@@ -287,6 +287,7 @@ section {
   margin-block: 0rem;
   border: none;
   box-shadow: none;
+  padding: 0;
 }
 
 .bild-box {
@@ -307,7 +308,9 @@ section {
   flex-direction: column-reverse;
   border: none;
 }
-
+.studera-sektion {
+  padding: 0;
+}
 .bild-box img {
   margin-top: var(--avstand-sm);
   border-top-left-radius: var(--avstand-xs);
@@ -430,7 +433,9 @@ section {
     display: flex;
     justify-content: space-evenly;
   }
-  .studera-sektion_right p,
+  /* .studera-sektion_right ul, */
+  .studera-sektion_right .studera-list_container,
+  .studera-sektion_right > p,
   .studera-sektion_left p {
     border-left: 3px solid var(--nav-bakgrund);
     margin: var(--avstand-sm);
@@ -461,7 +466,7 @@ section {
   .sammankomster-sektion,
   /* .ingress, */
   .studera-ul {
-    margin-inline: var(--avstand-xl);
+    /* margin-inline: var(--avstand-xl); */
     /* margin-bottom: 3rem; */
     /* border-bottom: 2px solid var(--accent-farg); */
     /* display: flex; */
