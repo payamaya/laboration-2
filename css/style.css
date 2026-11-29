@@ -227,10 +227,12 @@ h2 {
 .efter-utbildning-sektion p:nth-of-type(n + 1) {
   margin-block: var(--avstand-sm);
 }
+
 header img {
-  width: 100dvw;
   height: 250px;
   object-fit: cover;
+  min-width: 100dvw;
+  height: 400px;
 }
 /* article, */
 section {
@@ -523,10 +525,6 @@ section {
 
 /* ====================== MEDIA HEADER IMG=============================  */
 @media (min-width: 767px) {
-  header img {
-    width: 100dvw;
-    height: 400px;
-  }
   .sammankomster-sektion p,
   .sammankomster-sektion ul {
     margin-inline: 0;
