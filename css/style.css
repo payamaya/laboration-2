@@ -1,0 +1,402 @@
+@import url('/css/normalize.css');
+
+main ul {
+  padding-left: var(--avstand-l);
+  margin-bottom: var(--avstand-md);
+}
+main li {
+  margin-bottom: var(--avstand-xs);
+  font-size: var(--p-clamp);
+}
+
+/* INGRESS */
+.ingress {
+  min-width: 100%;
+  margin-bottom: var(--avstand-sm);
+}
+.ingress-tagline {
+  font-weight: 700;
+  font-size: var(--h3-clamp);
+  padding-block: var(--avstand-sm) var(--avstand-xs);
+}
+.ingress-para {
+  padding-top: var(--avstand-xs);
+}
+
+/* CITAT */
+blockquote {
+  border-left: 4px solid var(--nav-bakgrund);
+  background-color: var(--sekundar-farg);
+  color: var(--vit-farg);
+  padding: var(--avstand-xs);
+  margin-block: var(--avstand-md) var(--avstand-md);
+  font-style: italic;
+}
+
+picture {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-content: center;
+  flex-direction: column;
+  width: 100%;
+}
+
+figcaption {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-inline: var(--avstand-sm);
+  padding-top: var(--avstand-xs);
+}
+
+/* HEADING */
+h1 {
+  margin-block: var(--avstand-l) var(--avstand-md);
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  color: var(--accent-farg);
+}
+h2 {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-block: var(--avstand-md) var(--avstand-sm);
+  color: var(--accent-farg);
+  text-align: center;
+}
+
+/* UTBILDNING SEKTION */
+.utbildning-sektion {
+  display: flex;
+  padding: var(--avstand-sm);
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-around;
+}
+.utbildning-sektion p:nth-of-type(n + 1),
+.studera p:nth-of-type(n + 1),
+.sammankomster-sektion p:nth-of-type(n + 1),
+.efter-utbildning-sektion p:nth-of-type(n + 1) {
+  margin-block: var(--avstand-sm);
+}
+
+header img {
+  height: 250px;
+  object-fit: cover;
+  min-width: 100dvw;
+  height: 400px;
+}
+/* article, */
+section {
+  margin-block: var(--avstand-sm);
+  /* padding-inline: var(--avstand-sm); */
+  box-shadow: var(--box-shadow);
+  border: 1px solid var(--border-farg);
+  border-radius: var(--avstand-xs);
+
+  border: none;
+  box-shadow: none;
+}
+.utbildning-sektion p::first-letter,
+.studera p::first-letter,
+.sammankomster-sektion p::first-letter,
+.efter-utbildning-sektion p::first-letter {
+  text-transform: uppercase;
+  color: var(--accent-farg);
+  font-weight: 500;
+  font-size: var(--h4-clamp);
+}
+.sammankomster-sektion p:nth-of-type(n + 1) {
+  padding-block: var(--avstand-sm);
+}
+.sammankomster-sektion {
+  display: flex;
+  padding-top: var(--avstand-sm);
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.sammankomster-sektion p {
+  margin-block: 0;
+}
+.sammankomster h2 {
+  margin-bottom: 0;
+}
+.sammankomster .sammankomster-sektion > p {
+  margin-top: 0;
+  padding-top: 0;
+}
+.sammankomster-sektion ul {
+  padding-bottom: var(--avstand-sm);
+}
+.sammankomster-sektion > ul > li {
+  text-indent: var(--avstand-sm);
+}
+.studera {
+  padding: var(--avstand-sm);
+}
+
+.studera-sektion_para,
+.utbildning-sektion_para {
+  margin-inline: 0rem;
+  border: none;
+  box-shadow: none;
+}
+.utbildning-sektion_para {
+  margin-block: 0rem;
+  border: none;
+  box-shadow: none;
+  padding: 0;
+}
+
+.bild-box {
+  max-inline-size: 100%;
+  height: auto;
+  margin-bottom: var(--avstand-xs);
+  /* margin-bottom: 2rem; */
+}
+.bild-box figcaption {
+  margin-top: 0.5rem;
+  font-size: var(--h6-clamp);
+}
+
+/* STUDERA SEKTION */
+.studera-bild_container,
+.studera-bild_reverse {
+  display: flex;
+  flex-direction: column-reverse;
+  border: none;
+}
+.studera-sektion {
+  padding: 0;
+}
+.bild-box img {
+  margin-top: var(--avstand-sm);
+  border-top-left-radius: var(--avstand-xs);
+  border-top-right-radius: var(--avstand-xs);
+}
+.studera-programmering_list {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 100%;
+  border-radius: 12px;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.studera-programmering_list p,
+.studera-programmering_list ul {
+  margin: 0 0 1.25rem 0;
+  line-height: 1.6;
+  max-width: 65ch;
+}
+
+.studera-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.studera-ul li {
+  background-color: var(--bakgrund-farg);
+  color: var(--accent-farg);
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.4rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-farg);
+}
+
+/*====================== MEDAI QUERY ============================= */
+@media (min-width: 768px) {
+  li {
+    max-width: 80ch;
+  }
+  .efter-utbildning-sektion blockquote {
+    padding: var(--avstand-md);
+    width: 600px;
+    margin-top: 0;
+  }
+
+  .blockquote-div {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+  .blockquote-div p {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-bottom: var(--avstand-md);
+    flex-direction: column;
+    align-items: center;
+  }
+  .efter-utbildning-heading {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: var(--avstand-md);
+  }
+  .studera-bild_container,
+  .studera-bild_reverse {
+    padding: var(--avstand-sm);
+    display: grid;
+    grid-template-columns: repeat(2, minmax(300px, 1fr));
+    gap: 1.5rem;
+    align-items: center;
+    border: none;
+    box-shadow: none;
+  }
+
+  .studera-bild_container .bild-box img,
+  .studera-bild_reverse .bild-box img {
+    width: 100%;
+    max-height: 300px;
+    display: block;
+  }
+  .studera-bild_reverse .bild-box {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .efter-utbildning-heading p:nth-of-type(n + 1) {
+    margin-top: var(--avstand-md);
+  }
+}
+@media (min-width: 768px) {
+  .utbildning-sektion_para,
+  .studera-sektion_para > p {
+    display: flex;
+    border: none;
+    box-shadow: none;
+    align-items: baseline;
+  }
+  .utbildning-sektion_right p,
+  .utbildning-sektion_left p {
+    border-left: 3px solid var(--nav-bakgrund);
+    margin: var(--avstand-sm);
+    padding-inline-start: var(--avstand-md);
+    max-width: 65ch;
+  }
+  .studera-sektion_para {
+    display: flex;
+    justify-content: space-evenly;
+  }
+
+  .studera-sektion_right .studera-list_container,
+  .studera-sektion_right > p,
+  .studera-sektion_left p {
+    border-left: 3px solid var(--nav-bakgrund);
+    margin: var(--avstand-sm);
+    padding-inline-start: var(--avstand-md);
+    max-width: 65ch;
+  }
+
+  .utbildning-sektion_para {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: stretch;
+  }
+}
+
+/* ================ MEDIA SAMANNKOMSTER ===================== */
+@media (max-width: 767px) {
+  article,
+  .studera,
+  .studera-sektion,
+  .ingress,
+  .studera-bild_container,
+  .studera-bild_reverse {
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+  .utbildning-sektion,
+  .studera-sektion_para,
+  .sammankomster-sektion,
+  .blockquote-div {
+    max-width: 65ch;
+  }
+  .ingress-para,
+  .ingress-tagline {
+    max-width: 65ch;
+  }
+}
+@media (min-width: 768px) {
+  .sammankomster-sektion p,
+  .sammankomster-sektion ul {
+    margin-inline: var(--avstand-xl);
+  }
+  .studera-bild_reverse,
+  .studera-sektion_para,
+  .studera-bild_container,
+  .sammankomster-sektion,
+  /* .ingress, */
+  .studera-ul {
+    padding-block: var(--avstand-sm);
+  }
+  .studera-ul {
+    width: 100%;
+  }
+  .sammankomster-sektion p:nth-of-type(n + 1) {
+    padding-block: var(--avstand-sm);
+  }
+  .sammankomster-sektion p,
+  .sammankomster-sektion ul {
+    max-width: 65ch;
+  }
+}
+@media (min-width: 768px) {
+  .ingress {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .ingress-tagline {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 65ch;
+    padding-block: var(--avstand-xs);
+  }
+  .ingress-para {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 65ch;
+    padding-top: var(--avstand-xs);
+  }
+}
+
+/* ====================== MEDIA HEADER IMG=============================  */
+@media (min-width: 767px) {
+  .sammankomster-sektion p,
+  .sammankomster-sektion ul {
+    margin-inline: 0;
+  }
+  .sammankomster-sektion {
+    align-items: baseline;
+    flex-direction: row;
+    flex-wrap: nowrap;
+  }
+  .sammankomster-sektion p {
+    max-width: 50%;
+  }
+}
