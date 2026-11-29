@@ -2,16 +2,16 @@
 :root {
   /* Färger */
 
-  --primar-farg: #031a2dff;
+  --primar-farg: rgb(1, 25, 45);
   --nav-bakgrund: #2c78baff;
-  --sekundar-farg: rgb(15, 56, 91);
-  --bakgrund-farg: #031a2dff;
+  --sekundar-farg: rgb(7, 43, 75);
+  --bakgrund-farg: rgb(1, 22, 39);
   --border-farg: #196273;
   --text-farg: rgb(198, 234, 249);
   --vit-farg: rgb(230, 244, 255);
   --box-shadow: rgba(198, 234, 249, 0.2) 0px 7px 29px 0px;
 
-  --accent-farg: #ffc800;
+  --accent-farg: #ffcc15;
 
   /* AVSTÅND (Padding & Margin) */
   --avstand-xs: 0.4rem;
@@ -161,12 +161,12 @@ main li {
 /* INGRESS */
 .ingress {
   min-width: 100%;
-  margin-block: var(--avstand-xs) var(--avstand-md);
+  margin-bottom: var(--avstand-sm);
   padding: var(--avstand-sm);
 }
 .ingress-tagline {
   font-weight: 700;
-  padding-block: var(--avstand-md) var(--avstand-xs);
+  padding-block: var(--avstand-sm) var(--avstand-xs);
 }
 .ingress-para {
   padding-top: var(--avstand-xs);
@@ -472,8 +472,11 @@ section {
     width: 100%;
   }
   .sammankomster-sektion p:nth-of-type(n + 1) {
-    width: 80ch;
     padding-block: var(--avstand-sm);
+  }
+  .sammankomster-sektion p,
+  .sammankomster-sektion ul {
+    width: 65ch;
   }
 }
 @media (min-width: 768px) {
