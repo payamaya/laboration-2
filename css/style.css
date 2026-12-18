@@ -228,8 +228,8 @@ section {
 @media (min-width: 768px) {
   section {
     box-shadow: var(--box-shadow);
-    padding: var(--avstand-md);
-    margin-block: var(--avstand-md);
+    padding: var(--avstand-sm);
+    margin-block: var(--avstand-sm);
     border-radius: var(--avstand-xs);
   }
   li {
