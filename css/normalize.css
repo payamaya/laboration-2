@@ -9,11 +9,11 @@
   --primar-farg: rgb(1, 25, 45);
   --nav-bakgrund: #2c78baff;
   --sekundar-farg: rgb(7, 43, 75);
-  --bakgrund-farg: rgb(1, 22, 39);
+  --bakgrund-farg: rgb(0, 16, 29);
   --border-farg: #196273;
   --text-farg: rgb(198, 234, 249);
   --vit-farg: rgb(230, 244, 255);
-  --box-shadow: rgba(198, 234, 249, 0.2) 0px 7px 29px 0px;
+  --box-shadow: rgba(33, 34, 35, 0.2) 0px 2px 26px 0px;
 
   --accent-farg: #ffcc15;
 
@@ -34,11 +34,11 @@
   --h5-clamp: clamp(1.6rem, 1.5rem + 0.2dvw, 1.8rem);
   --h6-clamp: clamp(1.4rem, 1.35rem + 0.15dvw, 1.6rem);
   --p-clamp: clamp(1.6rem, 1.5rem + 0.25dvw, 1.8rem);
-  --font-family-Rubrik: 'Playwrite US Modern', cursive;
+  --font-family-Rubrik: 'Roboto  Slab', var(--huvud-typsnitt);
   font-optical-sizing: auto;
   font-weight: 700;
   font-style: normal;
-  --font-family-Text: 'Roboto Slab', serif;
+  --font-family-Text: 'Roboto', serif, var(--huvud-typsnitt);
   font-optical-sizing: auto;
   font-weight: 500;
   font-style: normal;
@@ -96,45 +96,40 @@ h5,
 h6 {
   font-family: var(--font-family-Rubrik);
 }
-h1 {
-  line-height: 1.15;
-  font-family: var(--font-family-Rubrik);
-}
-h2 {
-  line-height: 1.2;
-}
-h3 {
-  line-height: 1.25;
-}
-h4 {
-  line-height: 1.35;
-}
-h5 {
-  line-height: 1.4;
-}
+
 h6 {
   line-height: 1.45;
 }
 /* HEADING STORLEK */
 h1 {
+  line-height: 1.15;
   font-size: var(--h1-clamp);
 }
 h2 {
+  line-height: 1.2;
   font-size: var(--h2-clamp);
 }
 h3 {
+  line-height: 1.25;
   font-size: var(--h3-clamp);
 }
 h4 {
+  line-height: 1.35;
   font-size: var(--h4-clamp);
 }
 h5 {
+  line-height: 1.4;
   font-size: var(--h5-clamp);
 }
 p {
   font-size: var(--p-clamp);
-  line-height: 1.5;
+  line-height: 1.6;
   font-weight: 400;
+  max-width: 65ch;
+  margin-bottom: var(--avstand-md);
+}
+p:last-child {
+  margin-bottom: 0;
 }
 li {
   font-weight: 400;
