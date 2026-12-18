@@ -63,14 +63,14 @@ h1 {
   width: 100%;
   display: flex;
   justify-content: center;
-  color: var(--accent-farg);
+  /* color: var(--accent-farg); */
 }
 h2 {
   width: 100%;
   display: flex;
   justify-content: center;
   margin-block: var(--avstand-md);
-  color: var(--accent-farg);
+  /* color: var(--accent-farg); */
   text-align: center;
 }
 
