@@ -34,13 +34,13 @@
   --h5-clamp: clamp(1.6rem, 1.5rem + 0.2dvw, 1.8rem);
   --h6-clamp: clamp(1.4rem, 1.35rem + 0.15dvw, 1.6rem);
   --p-clamp: clamp(1.6rem, 1.5rem + 0.25dvw, 1.8rem);
+  --figcaption-clamp: clamp(1.4rem, 1.25rem + 0.15dvw, 1.6rem);
+
+  /* FONT FAMILY % FONT WEIGHT */
   --font-family-Rubrik: 'Roboto  Slab', var(--huvud-typsnitt);
   font-optical-sizing: auto;
   font-weight: 700;
-  font-style: normal;
   --font-family-Text: 'Roboto', serif, var(--huvud-typsnitt);
-  font-optical-sizing: auto;
-  font-weight: 500;
   font-style: normal;
 }
 
@@ -90,7 +90,7 @@ nav a {
 /* HEADING LiNE-HÖJD */
 h1,
 h2,
-h2,
+h3,
 h4,
 h5,
 h6 {

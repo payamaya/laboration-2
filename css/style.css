@@ -53,6 +53,8 @@ figcaption {
   padding-inline: var(--avstand-sm);
   padding-top: var(--avstand-xs);
   font-weight: 300;
+  font-style: italic;
+  font-size: var(--figcaption-clamp);
 }
 
 /* HEADING */
@@ -67,7 +69,7 @@ h2 {
   width: 100%;
   display: flex;
   justify-content: center;
-  margin-block: var(--avstand-md) var(--avstand-sm);
+  margin-block: var(--avstand-md);
   color: var(--accent-farg);
   text-align: center;
 }
@@ -97,8 +99,8 @@ header img {
 
 /* article, */
 section {
-  margin-block: var(--avstand-md);
-  padding: var(--avstand-xl);
+  margin-block: var(--avstand-sm);
+  padding: var(--avstand-xs);
   box-shadow: var(--box-shadow);
   border: 1px solid var(--border-farg);
   border-radius: var(--avstand-xs);
@@ -126,9 +128,9 @@ section {
 .sammankomster-sektion p {
   margin-block: 0;
 }
-.sammankomster h2 {
+/* .sammankomster h2 {
   margin-bottom: 0;
-}
+} */
 .sammankomster .sammankomster-sektion > p {
   margin-top: 0;
   padding-top: 0;
@@ -218,11 +220,17 @@ section {
   border: 1px solid var(--border-farg);
 }
 
+.utbildning-sektion_left {
+  margin-bottom: var(--avstand-sm);
+  /* border-bottom: 0.5px solid rgb(65, 65, 65); */
+}
 /*====================== MEDAI QUERY ============================= */
 @media (min-width: 768px) {
   section {
     box-shadow: var(--box-shadow);
     padding: var(--avstand-xl);
+    margin-block: var(--avstand-md);
+    border-radius: var(--avstand-xs);
   }
   li {
     max-width: 80ch;
@@ -270,6 +278,7 @@ section {
     width: 100%;
     display: block;
     aspect-ratio: 16/9;
+    min-height: 300px;
   }
   .studera-bild_reverse .bild-box {
     grid-column: 1;
