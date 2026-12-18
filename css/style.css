@@ -228,7 +228,7 @@ section {
 @media (min-width: 768px) {
   section {
     box-shadow: var(--box-shadow);
-    padding: var(--avstand-xl);
+    padding: var(--avstand-md);
     margin-block: var(--avstand-md);
     border-radius: var(--avstand-xs);
   }
@@ -426,7 +426,7 @@ section {
 @media (min-width: 600px) {
   .ingress {
     margin-top: var(--avstand-md);
-    padding-block: var(--avstand-xl);
+    padding-block: var(--avstand-sm);
   }
   .ingress-para {
     padding-inline: var(--avstand-l);
