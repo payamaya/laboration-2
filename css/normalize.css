@@ -37,7 +37,7 @@
   --figcaption-clamp: clamp(1.4rem, 1.25rem + 0.15dvw, 1.6rem);
 
   /* FONT FAMILY % FONT WEIGHT */
-  --font-family-Rubrik: 'Roboto  Slab', var(--huvud-typsnitt);
+  --font-family-Rubrik: 'Roboto Slab', var(--huvud-typsnitt);
   font-optical-sizing: auto;
   font-weight: 700;
   --font-family-Text: 'Roboto', serif, var(--huvud-typsnitt);
