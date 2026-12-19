@@ -40,7 +40,7 @@
   --font-family-Rubrik: 'Roboto Slab', var(--huvud-typsnitt);
   font-optical-sizing: auto;
   font-weight: 700;
-  --font-family-Text: 'Roboto', serif, var(--huvud-typsnitt);
+  --font-family-Text: 'Roboto', var(--huvud-typsnitt);
   font-style: normal;
 }
 
